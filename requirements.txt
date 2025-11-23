@@ -1,7 +1,7 @@
 requests
-pybase64
 dotenv
 flask
 flask_cors
 
 werkzeug
+
